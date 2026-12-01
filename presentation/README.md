@@ -1,0 +1,2 @@
+# Presentation plan
+Proposed sequence: problem and evidence; target customer; solution and demonstration; differentiation; business model; validation; financial assumptions; team contribution; limitations and next steps. Confirm official duration, format and judging rubric before finalizing.

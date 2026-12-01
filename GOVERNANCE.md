@@ -1,0 +1,5 @@
+# Governance (proposal; pending team approval)
+Coordinator maintains deadlines and decisions; research, engineering and business/design leads are to be appointed. The registered team leader is confirmed separately.
+Weekly review: completed work, evidence, next tasks, risks and decisions. Every task has an owner, deadline and acceptance criteria.
+Major scope, submission, licensing and commercialization decisions require explicit team agreement; unresolved disputes are escalated to the supervisor or university as appropriate.
+Repository administration does not confer ownership. Agree in writing on background IP, contributions, joint work, publication, portfolio use, licensing, commercialization, prize allocation, withdrawal and dispute resolution. Check BIT and competition rules first. Signed agreements remain private.

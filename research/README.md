@@ -1,0 +1,5 @@
+# Research protocol
+Research questions: What barriers affect small merchants' market-entry decisions? Which cost inputs are difficult to estimate? Would a transparent comparison tool improve decision-making?
+Start with literature and competitor review, then exploratory interviews; design a survey only after defining population and constructs. Recruit voluntarily, explain purpose, avoid unnecessary identifiers and store consent and raw records privately. Seek institutional review or guidance where applicable.
+Use Zotero for references and record source URL, date, geography, definition, license and limitations. Distinguish observed data, assumptions and simulated examples. Report sampling bias, missing data and uncertainty. Never fabricate results.
+Candidate sources: UN Comtrade (https://comtradeplus.un.org/), World Bank (https://data.worldbank.org/), official customs and marketplace fee schedules. Access and licensing must be checked.

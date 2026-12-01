@@ -1,0 +1,2 @@
+# Security and privacy
+Do not post credentials, vulnerabilities exposing personal data, or sensitive records in public issues. Report privately to the repository maintainer through an agreed team channel. Rotate exposed credentials immediately; deleting a commit does not guarantee removal from history or forks. Use synthetic data for demonstrations.

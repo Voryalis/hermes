@@ -1,0 +1,19 @@
+# Secrets and confidential material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+private/
+data/raw/
+data/identifiable/
+signed-agreements/
+# Development
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.log

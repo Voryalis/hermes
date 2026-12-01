@@ -1,0 +1,3 @@
+# Rights notice
+No open-source license is granted by this repository. Rights remain with their respective holders, subject to applicable law and any valid agreements. Public visibility does not constitute a general license; platform terms and statutory rights still apply.
+Ownership and licensing arrangements are pending team approval. Do not incorporate third-party material without checking permissions and attribution. Record source and license for each external asset or dependency. This notice is not a signed IP agreement.

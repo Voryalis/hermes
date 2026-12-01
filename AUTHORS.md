@@ -1,0 +1,2 @@
+# Contributions
+Team roster and roles will be published only after consent. Record substantial contributions with contributor-approved attribution, date, work description and evidence link. Git history supplements but does not replace contribution records.

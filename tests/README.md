@@ -1,0 +1,2 @@
+# Testing plan
+Test numeric input validation, currency units, zero and extreme fees, break-even calculation, missing assumptions, reproducibility, and user task completion. Record expected vs actual results, environment and date. No tests have been executed yet.
